@@ -15,8 +15,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=junior.cantor11@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: junior.cantor11@gmail.com" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jcantor.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: jcantor.dev@gmail.com" />
   </a>
 </div>
 
@@ -37,11 +37,11 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 | Project | Domain | Architecture & Impact | Stack |
 | :--- | :--- | :--- | :--- |
 | [**PredictivePlayer**](https://github.com/cantor11/colombiaGames-SIC-project) | Applied AI / MLOps | Real-time player engagement MLP (91.9% acc), churn XGBoost (94.8% ROC-AUC), and K-Means segmentation served at 15.6 ms latency. | `Python` `TensorFlow` `XGBoost` `FastAPI` `Streamlit` |
+| [**AI Triage Voice Assistant**](https://github.com/kevinJ1910/ai-triage) | Voice AI / LLMs | Automated medical triage voice assistant for hospital and telemedicine workflows with LLM-based clinical classification. | `Python` `TypeScript` `Docker` `LLMs` |
 | [**AdventureWorks ETL Data Mart**](https://github.com/cantor11/adventure_works_etl_datamart) | Data Engineering | Incremental ETL pipeline extracting from SQL Server into staging and dimensional Sales Data Mart schemas in PostgreSQL. | `Python` `SQL Server` `PostgreSQL` `ETL` |
 | [**Alexa Google TV Remote**](https://github.com/cantor11/alexa-googletv-remote) | Systems / IoT | Serverless voice remote for Google TV / Android TV via Alexa Skills and MQTT TLS (EMQX Cloud + native Android client). | `Kotlin` `Python` `MQTT` `Alexa` |
 | [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack SaaS | Web and mobile platform for salon operations: scheduling, client tracking, inventory, and financial workflows. ([Live](https://nailsoft.vercel.app)) | `TypeScript` `Java` `Vercel` |
 | [**Web3D Interactive Experience**](https://github.com/cantor11/web3D-project) | Creative Tech / 3D | Interactive 3D web showcase built for browser rendering and deployed via GitHub Pages. ([Live](https://cantor11.github.io/web3D-project/)) | `JavaScript` `Three.js` `Web3D` |
-| [**MiniZinc COP Models**](https://github.com/cantor11/proyecto-novelas) | Optimization | Constraint Optimization Problems modeled in MiniZinc with automated Python benchmarking and model quality analysis. | `MiniZinc` `Python` `LaTeX` |
 
 ---
 
