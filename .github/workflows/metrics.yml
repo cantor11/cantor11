@@ -1,0 +1,33 @@
+name: Generate GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate public profile metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: cantor11
+          committer_branch: metrics
+          committer_message: "chore(metrics): update profile telemetry [skip ci]"
+          template: classic
+          base: header, activity, community, repositories
+          config_timezone: America/Bogota
+          config_display: columns
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_ignored: tex, html, css, shell, powershell
+          plugin_languages_details: percentage
