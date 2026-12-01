@@ -15,8 +15,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:junior.cantor11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1F2328?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=junior.cantor11@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: junior.cantor11@gmail.com" />
   </a>
 </div>
 
@@ -26,9 +26,9 @@
 
 Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focused on **Software Engineering**, **Data Engineering**, and **Applied AI**.
 
-- **Software Engineering Intern @ Uplanner** *(May 2026 – Dec 2026)* — Migrating and optimizing ETL pipelines to **Apache Airflow** with **Polars**, building automated data-parity auditing flows, schema migrations, and internal web/Streamlit tools.
-- **Software Developer @ Global System Solutions** *(Jan 2024 – Jun 2024)* — Delivered a production mobile application for order management integrated with REST APIs and secure user authentication.
-- **AI & Data Training** — Samsung Innovation Campus AI Capstone Lead (TRL 6), AWS Academy Cloud Foundations & Data Engineering, MinTIC Data Analytics Bootcamp.
+- **Software Engineering Intern @ Uplanner** *(7 months)* — Migrated and optimized ETL pipelines to **Apache Airflow** with **Polars**, built automated data-parity auditing flows, executed schema migrations, and delivered internal web/Streamlit applications.
+- **Software Developer @ Global System Solutions** *(6 months)* — Built a production mobile application for order management integrated with REST APIs and secure user authentication.
+- **AI & Cloud Credentials** — Samsung Innovation Campus AI Capstone Lead (TRL 6), AWS Academy Cloud Foundations & Data Engineering, MinTIC Data Analytics Bootcamp.
 
 ---
 
@@ -49,20 +49,18 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,fastapi,django,react,postgres,redis,docker,kubernetes,aws,gcp,git,githubactions&theme=dark&perline=14" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,fastapi,django,react,postgres,redis,docker,kubernetes,aws,gcp,git,githubactions&theme=light&perline=14" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,django,react,postgres,redis,docker,kubernetes,aws,gcp,git,githubactions&theme=dark&perline=14" alt="Core Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" alt="Core Tech Stack" width="100%" />
   </picture>
 </div>
 
-<br />
-
 | Domain | Technologies |
 | :--- | :--- |
-| **Data Engineering & BI** | Python, Apache Airflow, dbt, Polars, Pandas, Databricks, SQL Server, PostgreSQL, Redis, Power BI, Tableau, Looker |
-| **Backend & Applied AI** | FastAPI, Django, TensorFlow, Keras, XGBoost, Scikit-learn, Streamlit, REST APIs |
+| **Data Engineering & BI** | Python, Apache Airflow, Snowflake, dbt, Databricks, Apache Spark, Polars, Pandas, SQL Server, PostgreSQL, Redis, MongoDB, Power BI, Tableau, Looker |
+| **Backend & Applied AI** | FastAPI, Django, TensorFlow, PyTorch, Keras, XGBoost, Scikit-learn, Streamlit, Java, REST APIs |
 | **Frontend & Mobile** | TypeScript, JavaScript, React, Angular, Kotlin, Three.js / Web3D |
-| **Cloud & DevOps** | AWS, Google Cloud (GCP), Docker, Kubernetes, GitHub Actions, Jenkins, Git |
+| **Cloud & DevOps** | AWS, Google Cloud (GCP), Docker, Kubernetes, GitHub Actions, Jenkins, Supabase, Firebase, Git |
 
 ---
 
