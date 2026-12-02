@@ -26,8 +26,8 @@
 
 Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focused on **Software Engineering**, **Data Engineering**, and **Applied AI**.
 
-- **Software Engineering Intern @ Uplanner** *(7 months)* — Migrated and optimized ETL pipelines to **Apache Airflow** with **Polars**, built automated data-parity auditing flows, executed schema migrations, and delivered internal web/Streamlit applications.
-- **Software Developer @ Global System Solutions** *(6 months)* — Built a production mobile application for order management integrated with REST APIs and secure user authentication.
+- **Research & Development Intern @ Uplanner** *(7 months)* — Migrated institutional course pipelines from **Pentaho to Apache Airflow** (Polars), aligned to Databricks standards, cutting pipeline execution time by up to **70%**. Built Streamlit screens to inspect and configure a timetable-optimization algorithm. Developed an AI agent (RAG with vector databases, ASR engine and NER model optimization).
+- **Software Developer @ Global System Solutions** *(6 months)* — Built a production mobile app that shortened the delivery cycle for internal staff, integrated through REST APIs with secure authentication.
 - **AI & Cloud Credentials** — Samsung Innovation Campus AI Capstone Lead (TRL 6), AWS Academy Cloud Foundations & Data Engineering, MinTIC Data Analytics Bootcamp.
 
 ---
@@ -37,10 +37,10 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 | Project | Domain | Architecture & Impact | Stack |
 | :--- | :--- | :--- | :--- |
 | [**PredictivePlayer**](https://github.com/cantor11/colombiaGames-SIC-project) | Applied AI / MLOps | Real-time player engagement MLP (91.9% acc), churn XGBoost (94.8% ROC-AUC), and K-Means segmentation served at 15.6 ms latency. | `Python` `TensorFlow` `XGBoost` `FastAPI` `Streamlit` |
-| [**AI Triage Voice Assistant**](https://github.com/kevinJ1910/ai-triage) | Voice AI / LLMs | Automated medical triage voice assistant for hospital and telemedicine workflows with LLM-based clinical classification. | `Python` `TypeScript` `Docker` `LLMs` |
+| [**AI-Triage**](https://github.com/kevinJ1910/ai-triage) | Voice AI / RAG | Near real-time clinical voice triage for hospital emergency rooms: Faster-Whisper ASR (2.39% WER), biomedical NER (RoBERTa, SNOMED/ICD-10), hybrid RAG (pgvector + BM25) and human-in-the-loop priority levels. Team project; my work: AI agent, RAG, ASR and NER optimization. | `Python` `Faster-Whisper` `RAG` `pgvector` `Celery` `Docker` |
 | [**AdventureWorks ETL Data Mart**](https://github.com/cantor11/adventure_works_etl_datamart) | Data Engineering | Incremental ETL pipeline extracting from SQL Server into staging and dimensional Sales Data Mart schemas in PostgreSQL. | `Python` `SQL Server` `PostgreSQL` `ETL` |
 | [**Alexa Google TV Remote**](https://github.com/cantor11/alexa-googletv-remote) | Systems / IoT | Serverless voice remote for Google TV / Android TV via Alexa Skills and MQTT TLS (EMQX Cloud + native Android client). | `Kotlin` `Python` `MQTT` `Alexa` |
-| [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack SaaS | Web and mobile platform for salon operations: scheduling, client tracking, inventory, and financial workflows. ([Live](https://nailsoft.vercel.app)) | `TypeScript` `Java` `Vercel` |
+| [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack SaaS | Solo-built PWA and Android app for nail salons: scheduling, client history, service catalog, inventory, and revenue reports. ([Live](https://nailsoft.vercel.app)) | `React` `TypeScript` `Vite` `Capacitor` `Vercel` |
 | [**Web3D Interactive Experience**](https://github.com/cantor11/web3D-project) | Creative Tech / 3D | Interactive 3D web showcase built for browser rendering and deployed via GitHub Pages. ([Live](https://cantor11.github.io/web3D-project/)) | `JavaScript` `Three.js` `Web3D` |
 
 ---
