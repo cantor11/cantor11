@@ -28,7 +28,7 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 
 - **Research & Development Intern @ Uplanner** *(7 months)* — Migrated institutional course pipelines from **Pentaho to Apache Airflow** (Polars), aligned to Databricks standards, cutting pipeline execution time by **70% on average**. Built Streamlit screens to inspect and configure a timetable-optimization algorithm. Developed an AI agent: RAG over vector databases and fine-tuning of the ASR engine, a biomedical NER model, and a local Qwen LLM.
 - **Software Developer @ Global System Solutions** *(6 months)* — Built a production mobile app that shortened the delivery cycle for internal staff, integrated through REST APIs with secure authentication.
-- **Freelance Web Developer** *(Dec 2025)* — Delivered websites for real clients: a live landing page for [MF Travel](https://mf-travel-landing-page.vercel.app) (React, TypeScript, Tailwind, Vercel), a second travel-agency landing page, and two online stores: one built end to end on Tiendanube (storefront, shipping, payments) and one storefront design on WordPress/WooCommerce.
+- **Freelance Web Developer** *(Dec 2025)* — Delivered websites for real clients: live landing pages for [MF Travel](https://mf-travel-landing-page.vercel.app) and [Viajes Viajaja](https://viajes-viajaja.vercel.app/) (React, TypeScript, Tailwind, Vercel), and two online stores: one built end to end on Tiendanube (storefront, shipping, payments) and one storefront design on WordPress/WooCommerce.
 - **AI & Cloud Credentials** — Samsung Innovation Campus AI Capstone Lead (TRL 6), AWS Academy Cloud Foundations & Data Engineering, MinTIC Data Analytics Bootcamp.
 
 ---
@@ -68,7 +68,7 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 ### Activity & Telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/cantor11/cantor11/metrics/github-metrics.svg" alt="GitHub Metrics" width="88%" />
+  <img src="https://raw.githubusercontent.com/cantor11/cantor11/output/github-metrics.svg" alt="GitHub Metrics" width="88%" />
 
   <br /><br />
 

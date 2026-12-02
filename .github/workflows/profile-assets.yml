@@ -1,0 +1,67 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pre-pull metrics container image with retries
+        run: |
+          for attempt in 1 2 3 4; do
+            if docker image pull ghcr.io/lowlighter/metrics:v3.34-beta; then
+              exit 0
+            fi
+            echo "Pull attempt $attempt failed; retrying in 10s..."
+            sleep 10
+          done
+          exit 1
+
+      - name: Generate GitHub metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: cantor11
+          output_action: none
+          template: classic
+          base: header, activity, community, repositories
+          config_timezone: America/Bogota
+          config_display: columns
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_ignored: tex, html, css, shell, powershell
+          plugin_languages_details: percentage
+
+      - name: Generate contribution snake SVGs (light and dark)
+        uses: platane/snk/svg-only@v3
+        with:
+          github_user_name: cantor11
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Collect all generated SVGs into dist
+        run: |
+          mkdir -p dist
+          cp /metrics_renders/github-metrics.svg dist/github-metrics.svg
+          ls -lh dist/
+
+      - name: Publish SVGs to single output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "chore(assets): update profile metrics and snake SVGs [skip ci]"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
