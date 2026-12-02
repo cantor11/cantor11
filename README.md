@@ -7,7 +7,7 @@
 
   <br /><br />
 
-  <a href="https://cantor11.github.io/web3D-project/">
+  <a href="https://cantor11.github.io/dev/">
     <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;
@@ -36,12 +36,12 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 
 | Project | Domain | Architecture & Impact | Stack |
 | :--- | :--- | :--- | :--- |
+| [**AI-Triage**](https://github.com/kevinJ1910/ai-triage) | Voice AI / RAG | Near real-time clinical voice triage for hospital emergency rooms: Faster-Whisper ASR (2.39% WER), biomedical NER (RoBERTa, SNOMED/ICD-10), hybrid RAG (pgvector + BM25) and human-in-the-loop priority levels. Team project (151 of 267 commits are mine); my work: the AI agent, RAG over pgvector, and fine-tuning of the ASR engine, the NER model and a local Qwen LLM. | `Python` `Faster-Whisper` `RAG` `pgvector` `Celery` `Docker` |
 | [**PredictivePlayer**](https://github.com/cantor11/colombiaGames-SIC-project) | Applied AI / MLOps | Real-time player engagement MLP (91.9% acc), churn XGBoost (94.8% ROC-AUC), and K-Means segmentation served at 15.6 ms latency. | `Python` `TensorFlow` `XGBoost` `FastAPI` `Streamlit` |
-| [**AI-Triage**](https://github.com/kevinJ1910/ai-triage) | Voice AI / RAG | Near real-time clinical voice triage for hospital emergency rooms: Faster-Whisper ASR (2.39% WER), biomedical NER (RoBERTa, SNOMED/ICD-10), hybrid RAG (pgvector + BM25) and human-in-the-loop priority levels. Team project; my work: the AI agent, RAG over pgvector, and fine-tuning of the ASR engine, the NER model and a local Qwen LLM. | `Python` `Faster-Whisper` `RAG` `pgvector` `Celery` `Docker` |
+| [**Interactive 3D Portfolio**](https://github.com/cantor11/dev) | Frontend / Creative Tech | 3D portfolio with an equivalent no-WebGL HTML version. Strict TypeScript, React Three Fiber, GSAP and Rapier physics; CI on every push runs ESLint (jsx-a11y), 95 unit tests with a coverage threshold, Playwright E2E with axe (WCAG 2.2 AA) and a bundle budget. ([Live](https://cantor11.github.io/dev/)) | `React` `TypeScript` `Three.js` `R3F` `GSAP` `Playwright` |
 | [**AdventureWorks ETL Data Mart**](https://github.com/cantor11/adventure_works_etl_datamart) | Data Engineering | Incremental ETL pipeline extracting from SQL Server into staging and dimensional Sales Data Mart schemas in PostgreSQL. | `Python` `SQL Server` `PostgreSQL` `ETL` |
+| [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack Product | PWA and Android app (Capacitor) for nail salons: scheduling, client history, service catalog, inventory, and revenue reports. ([Live](https://nailsoft.vercel.app)) | `React` `TypeScript` `Vite` `Capacitor` `Vercel` |
 | [**Alexa Google TV Remote**](https://github.com/cantor11/alexa-googletv-remote) | Systems / IoT | Serverless voice remote for Google TV / Android TV via Alexa Skills and MQTT TLS (EMQX Cloud + native Android client). | `Kotlin` `Python` `MQTT` `Alexa` |
-| [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack SaaS | Solo-built PWA and Android app for nail salons: scheduling, client history, service catalog, inventory, and revenue reports. ([Live](https://nailsoft.vercel.app)) | `React` `TypeScript` `Vite` `Capacitor` `Vercel` |
-| [**Web3D Interactive Experience**](https://github.com/cantor11/web3D-project) | Creative Tech / 3D | Interactive 3D web showcase built for browser rendering and deployed via GitHub Pages. ([Live](https://cantor11.github.io/web3D-project/)) | `JavaScript` `Three.js` `Web3D` |
 
 ---
 
