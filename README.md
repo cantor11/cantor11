@@ -28,6 +28,7 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 
 - **Research & Development Intern @ Uplanner** *(7 months)* — Migrated institutional course pipelines from **Pentaho to Apache Airflow** (Polars), aligned to Databricks standards, cutting pipeline execution time by **70% on average**. Built Streamlit screens to inspect and configure a timetable-optimization algorithm. Developed an AI agent: RAG over vector databases and fine-tuning of the ASR engine, a biomedical NER model, and a local Qwen LLM.
 - **Software Developer @ Global System Solutions** *(6 months)* — Built a production mobile app that shortened the delivery cycle for internal staff, integrated through REST APIs with secure authentication.
+- **Freelance Web Developer** *(independent clients)* — Delivered websites for real clients, including a live landing page for [MF Travel](https://mf-travel-landing-page.vercel.app) (React, TypeScript, Tailwind, Vercel) and online stores on Tiendanube and WooCommerce.
 - **AI & Cloud Credentials** — Samsung Innovation Campus AI Capstone Lead (TRL 6), AWS Academy Cloud Foundations & Data Engineering, MinTIC Data Analytics Bootcamp.
 
 ---
@@ -40,7 +41,7 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 | [**PredictivePlayer**](https://github.com/cantor11/colombiaGames-SIC-project) | Applied AI / MLOps | Real-time player engagement MLP (91.9% acc), churn XGBoost (94.8% ROC-AUC), and K-Means segmentation served at 15.6 ms latency. | `Python` `TensorFlow` `XGBoost` `FastAPI` `Streamlit` |
 | [**Interactive 3D Portfolio**](https://github.com/cantor11/dev) | Frontend / Creative Tech | 3D portfolio with an equivalent no-WebGL HTML version. Strict TypeScript, React Three Fiber, GSAP and Rapier physics; CI on every push runs ESLint (jsx-a11y), 95 unit tests with a coverage threshold, Playwright E2E with axe (WCAG 2.2 AA) and a bundle budget. ([Live](https://cantor11.github.io/dev/)) | `React` `TypeScript` `Three.js` `R3F` `GSAP` `Playwright` |
 | [**AdventureWorks ETL Data Mart**](https://github.com/cantor11/adventure_works_etl_datamart) | Data Engineering | Incremental ETL pipeline extracting from SQL Server into staging and dimensional Sales Data Mart schemas in PostgreSQL. | `Python` `SQL Server` `PostgreSQL` `ETL` |
-| [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack Product | PWA and Android app (Capacitor) for nail salons: scheduling, client history, service catalog, inventory, and revenue reports. ([Live](https://nailsoft.vercel.app)) | `React` `TypeScript` `Vite` `Capacitor` `Vercel` |
+| [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack Product | Lead developer. PWA and Android app (Capacitor) for nail salons: scheduling, client history, service catalog, inventory, and revenue reports. Teammates later added voice-booking and Vision AI features for a university course. ([Live](https://nailsoft.vercel.app)) | `React` `TypeScript` `Vite` `Capacitor` `Firebase` `Vercel` |
 | [**Alexa Google TV Remote**](https://github.com/cantor11/alexa-googletv-remote) | Systems / IoT | Serverless voice remote for Google TV / Android TV via Alexa Skills and MQTT TLS (EMQX Cloud + native Android client). | `Kotlin` `Python` `MQTT` `Alexa` |
 
 ---
