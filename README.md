@@ -26,7 +26,7 @@
 
 Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focused on **Software Engineering**, **Data Engineering**, and **Applied AI**.
 
-- **Research & Development Intern @ Uplanner** *(7 months)* — Migrated institutional course pipelines from **Pentaho to Apache Airflow** (Polars), aligned to Databricks standards, cutting pipeline execution time by **70% on average**. Built Streamlit screens to inspect and configure a timetable-optimization algorithm. Developed an AI agent: RAG over vector databases and fine-tuning of the ASR engine, a biomedical NER model, and a local Qwen LLM.
+- **Research & Development Intern @ Uplanner** *(7 months)* — Migrated institutional course ETL pipelines from **Pentaho to Apache Airflow** (`KubernetesExecutor`) with **Polars & PyArrow/Parquet**, cutting execution time by **70% on average**. Built automated data-parity/idempotency tests, a JSON DSL business-rule engine, and **Streamlit** views for a constraint-based scheduling algorithm. Developed AI agents (**LangGraph, MCP, Amazon Bedrock, n8n**) with **Langfuse/OpenTelemetry** observability on **AWS & Kubernetes/ArgoCD**.
 - **Software Developer @ Global System Solutions** *(6 months)* — Built a production mobile app that shortened the delivery cycle for internal staff, integrated through REST APIs with secure authentication.
 - **Freelance Web Developer** *(Dec 2025)* — Delivered websites for real clients: live landing pages for [MF Travel](https://mf-travel-landing-page.vercel.app) and [Viajes Viajaja](https://viajes-viajaja.vercel.app/) (React, TypeScript, Tailwind, Vercel), and two online stores: one built end to end on Tiendanube (storefront, shipping, payments) and one storefront design on WordPress/WooCommerce.
 - **AI & Cloud Credentials** — Samsung Innovation Campus AI Capstone Lead (TRL 6), AWS Academy Cloud Foundations & Data Engineering, MinTIC Data Analytics Bootcamp.
@@ -58,10 +58,10 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Data Engineering & BI** | Python, Apache Airflow, Snowflake, dbt, Databricks, Apache Spark, Polars, Pandas, SQL Server, PostgreSQL, Redis, MongoDB, Power BI, Tableau, Looker |
-| **Backend & Applied AI** | FastAPI, Django, TensorFlow, PyTorch, Keras, XGBoost, Scikit-learn, Streamlit, Java, REST APIs |
-| **Frontend & Mobile** | TypeScript, JavaScript, React, Angular, Kotlin, Three.js / Web3D |
-| **Cloud & DevOps** | AWS, Google Cloud (GCP), Docker, Kubernetes, GitHub Actions, Jenkins, Supabase, Firebase, Git |
+| **Data Engineering & BI** | Python, Apache Airflow, Polars, PyArrow / Parquet, Pandas, dbt, Databricks, Apache Spark, Pentaho, PostgreSQL, SQL Server, MySQL, Redis, Power BI, Tableau, Looker |
+| **Backend & Applied AI** | FastAPI, Pydantic, SQLAlchemy, GraphQL (Apollo), Express.js, Django, LangGraph, LangChain, MCP, Amazon Bedrock, TensorFlow, PyTorch, XGBoost, Streamlit |
+| **Frontend & Mobile** | TypeScript, JavaScript, React, Vue 3, Nuxt.js, Angular, Tailwind CSS, Kotlin, Three.js / Web3D |
+| **Cloud & DevOps** | AWS (EKS, S3, Bedrock, SSM), Google Cloud (GCP), Docker, Kubernetes, ArgoCD, Kustomize, GitHub Actions, Woodpecker CI, Playwright, Vitest, Git |
 
 ---
 
