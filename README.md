@@ -7,8 +7,8 @@
 
   <br /><br />
 
-  <a href="https://cantor11.github.io/dev/">
-    <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  <a href="https://jcantor.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/junior-cantor-arevalo/">
@@ -39,7 +39,7 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 | :--- | :--- | :--- | :--- |
 | [**AI-Triage**](https://github.com/kevinJ1910/ai-triage) | Voice AI / RAG | Near real-time clinical voice triage for hospital emergency rooms: Faster-Whisper ASR (2.39% WER), biomedical NER (RoBERTa, SNOMED/ICD-10), hybrid RAG (pgvector + BM25) and human-in-the-loop priority levels. Team project (151 of 267 commits are mine); my work: the AI agent, RAG over pgvector, and fine-tuning of the ASR engine, the NER model and a local Qwen LLM. | `Python` `Faster-Whisper` `RAG` `pgvector` `Celery` `Docker` |
 | [**PredictivePlayer**](https://github.com/cantor11/colombiaGames-SIC-project) | Applied AI / MLOps | Real-time player engagement MLP (91.9% acc), churn XGBoost (94.8% ROC-AUC), and K-Means segmentation served at 15.6 ms latency. | `Python` `TensorFlow` `XGBoost` `FastAPI` `Streamlit` |
-| [**Interactive 3D Portfolio**](https://github.com/cantor11/dev) | Frontend / Creative Tech | 3D portfolio with an equivalent no-WebGL HTML version. Strict TypeScript, React Three Fiber, GSAP and Rapier physics; CI on every push runs ESLint (jsx-a11y), 95 unit tests with a coverage threshold, Playwright E2E with axe (WCAG 2.2 AA) and a bundle budget. ([Live](https://cantor11.github.io/dev/)) | `React` `TypeScript` `Three.js` `R3F` `GSAP` `Playwright` |
+| [**Interactive 3D Portfolio**](https://github.com/cantor11/dev) | Frontend / Creative Tech | 3D portfolio with an equivalent no-WebGL HTML version. Strict TypeScript, React Three Fiber, GSAP and Rapier physics; CI on every push runs ESLint (jsx-a11y), 95 unit tests with a coverage threshold, Playwright E2E with axe (WCAG 2.2 AA) and a bundle budget. ([Live](https://jcantor.vercel.app/)) | `React` `TypeScript` `Three.js` `R3F` `GSAP` `Playwright` |
 | [**AdventureWorks ETL Data Mart**](https://github.com/cantor11/adventure_works_etl_datamart) | Data Engineering | Incremental ETL pipeline extracting from SQL Server into staging and dimensional Sales Data Mart schemas in PostgreSQL. | `Python` `SQL Server` `PostgreSQL` `ETL` |
 | [**Nailsoft**](https://github.com/cantor11/nailsoft) | Full-Stack Product | Lead developer. PWA and Android app (Capacitor) for nail salons: scheduling, client history, service catalog, inventory, and revenue reports. Teammates later added voice-booking and Vision AI features for a university course. ([Live](https://nailsoft.vercel.app)) | `React` `TypeScript` `Vite` `Capacitor` `Firebase` `Vercel` |
 | [**Alexa Google TV Remote**](https://github.com/cantor11/alexa-googletv-remote) | Systems / IoT | Serverless voice remote for Google TV / Android TV via Alexa Skills and MQTT TLS (EMQX Cloud + native Android client). | `Kotlin` `Python` `MQTT` `Alexa` |
@@ -67,7 +67,18 @@ Systems Engineering student at **Universidad del Valle** (Cali, Colombia) focuse
 
 ### Activity & Telemetry
 
+<p align="center">
+  <a href="https://github.com/cantor11?tab=stars"><strong>56 stars given</strong></a>
+</p>
+
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cantor11&amp;theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cantor11&amp;theme=github" alt="Top programming languages by number of repositories" width="340" />
+  </picture>
+
+  <br /><br />
+
   <img src="https://raw.githubusercontent.com/cantor11/cantor11/output/github-metrics.svg" alt="GitHub Metrics" width="88%" />
 
   <br /><br />
